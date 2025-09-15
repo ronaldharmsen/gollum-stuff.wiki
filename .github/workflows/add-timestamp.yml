@@ -1,9 +1,6 @@
 name: Add Timestamp to Markdown Files
  
 on:
-  gollum:
-    pages:
-      - master
   push:
     branches:
       - master
