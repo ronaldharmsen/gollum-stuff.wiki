@@ -1,0 +1,5 @@
+# Welcome to the gollum-stuff wiki!
+
+This wiki shows gollum based wiki pages on github (this one is in Markdown for instance)
+
+
