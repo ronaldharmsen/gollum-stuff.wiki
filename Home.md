@@ -8,3 +8,4 @@ graph TD
 	A[markdown] --> B[documentation]
 ```
 
+### let's check our automation
